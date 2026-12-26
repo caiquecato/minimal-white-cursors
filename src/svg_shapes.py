@@ -5,27 +5,27 @@ STYLES = {
     "01_Classic_Tapered": {
         "name": "01 Classic Tapered White",
         "fill": "#FAFAFA",
-        "shade": "#DCE2EA",
-        "stroke": "#1E242E",
-        "accent": "#475569",
+        "shade": "#E0E0E0",
+        "stroke": "#000000",
+        "accent": "#525252",
         "pointer_kind": "classic",
         "spinner_kind": "ring",
     },
     "02_TailLess_Dart": {
         "name": "02 Tail-less Dart White",
         "fill": "#F8FAFC",
-        "shade": "#CBD5E1",
-        "stroke": "#181E29",
-        "accent": "#64748B",
+        "shade": "#D4D4D4",
+        "stroke": "#000000",
+        "accent": "#666666",
         "pointer_kind": "dart",
         "spinner_kind": "double_ring",
     },
     "03_Soft_Pebble": {
         "name": "03 Soft Pebble White",
         "fill": "#FFFFFF",
-        "shade": "#E2E8F0",
-        "stroke": "#242933",
-        "accent": "#64748B",
+        "shade": "#E5E5E5",
+        "stroke": "#000000",
+        "accent": "#666666",
         "pointer_kind": "pebble",
         "spinner_kind": "ring",
     },
@@ -34,152 +34,152 @@ STYLES = {
         "fill": "rgba(255,255,255,0.14)",
         "shade": "rgba(255,255,255,0.28)",
         "stroke": "#F8FAFC",
-        "outer_stroke": "#181E29",
-        "accent": "#E2E8F0",
+        "outer_stroke": "#000000",
+        "accent": "#E5E5E5",
         "pointer_kind": "hollow",
         "spinner_kind": "dashed",
     },
     "05_Origami_Fold": {
         "name": "05 Origami Fold White",
         "fill": "#FFFFFF",
-        "shade": "#CBD5E1",
-        "stroke": "#1E242E",
-        "accent": "#475569",
+        "shade": "#D4D4D4",
+        "stroke": "#000000",
+        "accent": "#525252",
         "pointer_kind": "origami",
         "spinner_kind": "hex",
     },
     "06_Architectural_Needle": {
         "name": "06 Architectural Needle White",
         "fill": "#F8FAFC",
-        "shade": "#CBD5E1",
-        "stroke": "#111827",
-        "accent": "#334155",
+        "shade": "#D4D4D4",
+        "stroke": "#000000",
+        "accent": "#404040",
         "pointer_kind": "needle",
         "spinner_kind": "crosshair",
     },
     "07_Crisp_Pixel": {
         "name": "07 Crisp Pixel Minimal White",
         "fill": "#FFFFFF",
-        "shade": "#D1D5DB",
-        "stroke": "#111827",
-        "accent": "#4B5563",
+        "shade": "#D4D4D4",
+        "stroke": "#000000",
+        "accent": "#525252",
         "pointer_kind": "pixel",
         "spinner_kind": "pixel",
     },
     "08_Swept_Wing": {
         "name": "08 Swept Wing White",
         "fill": "#FAFAFA",
-        "shade": "#CBD5E1",
-        "stroke": "#1E242E",
-        "accent": "#475569",
+        "shade": "#D4D4D4",
+        "stroke": "#000000",
+        "accent": "#525252",
         "pointer_kind": "wing",
         "spinner_kind": "twin_arc",
     },
     "09_Fountain_Nib": {
         "name": "09 Fountain Nib White",
         "fill": "#FFFFFF",
-        "shade": "#D8DEE9",
-        "stroke": "#1E242E",
-        "accent": "#3B4252",
+        "shade": "#DCDCDC",
+        "stroke": "#000000",
+        "accent": "#404040",
         "pointer_kind": "nib",
         "spinner_kind": "orbital",
     },
     "10_Detached_Tail": {
         "name": "10 Detached Tail White",
         "fill": "#F8FAFC",
-        "shade": "#CBD5E1",
-        "stroke": "#181E29",
-        "accent": "#475569",
+        "shade": "#D4D4D4",
+        "stroke": "#000000",
+        "accent": "#525252",
         "pointer_kind": "detached",
         "spinner_kind": "orbit_dot",
     },
     "11_Chamfered_Blade": {
         "name": "11 Chamfered Blade White",
         "fill": "#FFFFFF",
-        "shade": "#CBD5E1",
-        "stroke": "#181E29",
-        "accent": "#475569",
+        "shade": "#D4D4D4",
+        "stroke": "#000000",
+        "accent": "#525252",
         "pointer_kind": "blade",
         "spinner_kind": "octagon",
     },
     "12_Minimal_Crescent": {
         "name": "12 Minimal Crescent White",
         "fill": "#FAFAFA",
-        "shade": "#D8DEE9",
-        "stroke": "#1E242E",
-        "accent": "#64748B",
+        "shade": "#DCDCDC",
+        "stroke": "#000000",
+        "accent": "#666666",
         "pointer_kind": "crescent",
         "spinner_kind": "crescent",
     },
     "13_Double_Chevron": {
         "name": "13 Double Chevron White",
         "fill": "#FFFFFF",
-        "shade": "#CBD5E1",
-        "stroke": "#181E29",
-        "accent": "#475569",
+        "shade": "#D4D4D4",
+        "stroke": "#000000",
+        "accent": "#525252",
         "pointer_kind": "chevron",
         "spinner_kind": "concentric",
     },
     "14_Stencil_Cut": {
         "name": "14 Stencil Cut White",
         "fill": "#F8FAFC",
-        "shade": "#CBD5E1",
-        "stroke": "#111827",
-        "accent": "#334155",
+        "shade": "#D4D4D4",
+        "stroke": "#000000",
+        "accent": "#404040",
         "pointer_kind": "stencil",
         "spinner_kind": "stencil_ring",
     },
     "15_Diamond_Kite": {
         "name": "15 Diamond Kite White",
         "fill": "#FFFFFF",
-        "shade": "#CBD5E1",
-        "stroke": "#1E242E",
-        "accent": "#475569",
+        "shade": "#D4D4D4",
+        "stroke": "#000000",
+        "accent": "#525252",
         "pointer_kind": "kite",
         "spinner_kind": "diamond",
     },
     "16_Ribbon_Twist": {
         "name": "16 Ribbon Twist White",
         "fill": "#FFFFFF",
-        "shade": "#CBD5E1",
-        "stroke": "#1E242E",
-        "accent": "#475569",
+        "shade": "#D4D4D4",
+        "stroke": "#000000",
+        "accent": "#525252",
         "pointer_kind": "ribbon",
         "spinner_kind": "ribbon_ring",
     },
     "17_Swiss_Dot_Grid": {
         "name": "17 Swiss Dot-Grid White",
         "fill": "#FFFFFF",
-        "shade": "#E2E8F0",
-        "stroke": "#181E29",
-        "accent": "#475569",
+        "shade": "#E5E5E5",
+        "stroke": "#000000",
+        "accent": "#525252",
         "pointer_kind": "swiss_dot",
         "spinner_kind": "dot_ring",
     },
     "18_Retro_Mac_Classic": {
         "name": "18 Retro Mac Classic White",
         "fill": "#FFFFFF",
-        "shade": "#D1D5DB",
-        "stroke": "#111827",
-        "accent": "#374151",
+        "shade": "#D4D4D4",
+        "stroke": "#000000",
+        "accent": "#404040",
         "pointer_kind": "retro_mac",
         "spinner_kind": "clock",
     },
     "19_Floating_Ring_Base": {
         "name": "19 Floating Ring-Base White",
         "fill": "#FAFAFA",
-        "shade": "#CBD5E1",
-        "stroke": "#1E242E",
-        "accent": "#475569",
+        "shade": "#D4D4D4",
+        "stroke": "#000000",
+        "accent": "#525252",
         "pointer_kind": "floating_ring",
         "spinner_kind": "halo_ring",
     },
     "20_Micro_Compass": {
         "name": "20 Micro-Compass White",
         "fill": "#FFFFFF",
-        "shade": "#CBD5E1",
-        "stroke": "#181E29",
-        "accent": "#475569",
+        "shade": "#D4D4D4",
+        "stroke": "#000000",
+        "accent": "#525252",
         "pointer_kind": "compass",
         "spinner_kind": "compass",
     },
@@ -252,12 +252,13 @@ def pointer_svg(s: dict, scale: float = 1.0, tx: float = 0.0, ty: float = 0.0) -
         shade = f'<path d="M 15,10 Q 34,45 22,82 Q 35,62 43,62 Q 31,40 15,10 Z" fill="{s["shade"]}"/>'
         inner = _stroke_path(d, s) + shade + _stroke_path(d, s, fill_override="none")
     elif k == "nib":
-        d = "M 16,10 C 38,16 58,28 65,48 L 54,60 L 63,72 L 50,84 L 38,73 L 28,64 C 20,44 16,26 16,10 Z"
+        # 09 Fountain Nib: straight, symmetric fountain nib pointing top-left (16,10)
+        d = "M 16,10 C 34,16 51,29 61,49 L 47,63 C 29,52 19,32 16,10 Z"
         slit = (
-            f'<line x1="17" y1="11" x2="39" y2="41" stroke="{s["stroke"]}" stroke-width="2.6" stroke-linecap="round"/>'
-            f'<circle cx="41" cy="43" r="3.4" fill="{s["stroke"]}"/>'
+            f'<line x1="17" y1="11" x2="36" y2="38" stroke="{s["stroke"]}" stroke-width="2.4" stroke-linecap="round"/>'
+            f'<circle cx="38" cy="40" r="3.4" fill="{s["stroke"]}"/>'
         )
-        cuff = f'<path d="M 38,73 L 54,60 L 63,72 L 50,84 Z" fill="{s["shade"]}" stroke="{s["stroke"]}" stroke-width="3.6" stroke-linejoin="round"/>'
+        cuff = f'<path d="M 47,63 L 61,49 L 70,58 L 56,72 Z" fill="{s["shade"]}" stroke="{s["stroke"]}" stroke-width="3.6" stroke-linejoin="round"/>'
         inner = _stroke_path(d, s) + slit + cuff
     elif k == "blade":
         # 11 Chamfered Blade: faceted bevel blade pointing top-left (16,10)
@@ -322,11 +323,8 @@ def pointer_svg(s: dict, scale: float = 1.0, tx: float = 0.0, ty: float = 0.0) -
         notch = f'<polygon points="33,38 43,45 38,53 31,46" fill="{s["stroke"]}"/>'
         inner = _stroke_path(d, s, sw=4.0) + notch
     else:  # detached
-        head = (
-            "M 16,10 L 23,60 Q 24,64 28,61 Q 38,51 44,49 Q 49,47 64,45 "
-            "Q 68,44 65,40 L 18,10 Z"
-        )
-        tail = "M 45,60 L 54,79 C 56,83 50,86 48,82 L 39,63 C 37,59 43,56 45,60 Z"
+        head = "M 16,10 L 18,68 L 37,54 L 68,54 Z"
+        tail = "M 42,61 L 51,83 C 53,87 47,90 45,86 L 36,64 C 34,60 40,57 42,61 Z"
         inner = _stroke_path(head, s, sw=4.2) + _stroke_path(tail, s, sw=4.2)
 
     return f'<g transform="translate({tx},{ty}) scale({scale})">{inner}</g>'
@@ -346,18 +344,19 @@ def link_hand_svg(s: dict) -> str:
         )
         return _wrap_svg(_stroke_path(d, s, sw=4.0) + lines)
 
+    # Natural proportional hand matching classic Windows pointer silhouette
     hand_d = (
-        "M 34,16 C 34,9 44,9 44,16 L 44,38 "
-        "C 46,33 54,33 55,39 L 55,41 "
-        "C 57,36 65,36 66,42 L 66,44 "
-        "C 68,40 75,41 75,47 L 75,62 "
-        "C 75,75 66,86 52,86 L 42,86 "
-        "C 31,86 25,77 20,66 "
-        "L 15,56 C 12,50 19,45 24,50 L 34,58 Z"
+        "M 37,14 C 37,8 46,8 46,14 L 46,38 "
+        "C 47,33 55,33 55,39 L 55,41 "
+        "C 56,36 64,36 64,42 L 64,45 "
+        "C 66,41 73,42 73,48 L 73,65 "
+        "C 73,77 65,86 52,86 L 44,86 "
+        "C 33,86 27,79 21,70 L 14,59 "
+        "C 11,54 16,47 22,50 L 37,58 Z"
     )
     knuckles = (
-        f'<path d="M 44,38 L 44,50 M 55,41 L 55,51 M 66,44 L 66,53" '
-        f'fill="none" stroke="{s["stroke"]}" stroke-width="3.0" stroke-linecap="round"/>'
+        f'<path d="M 46,38 L 46,52 M 55,41 L 55,52 M 64,45 L 64,54" '
+        f'fill="none" stroke="{s["stroke"]}" stroke-width="2.9" stroke-linecap="round"/>'
     )
     if k == "pebble":
         # Chubby rounded soft hand
