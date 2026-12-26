@@ -2,7 +2,7 @@
 // @id              minimal-white-cursors
 // @name            Minimal White Cursors
 // @description     Applies any of 20 minimalist white 4K cursor packs (17 roles, 32-96px, 24-frame .ani)
-// @version         1.1.0
+// @version         1.1.1
 // @author          caiquecato
 // @github          https://github.com/caiquecato
 // @homepage        https://github.com/caiquecato/minimal-white-cursors
@@ -170,6 +170,9 @@ static void ApplyPack(const std::wstring& packName, int cursorSize) {
     }
     RegCloseKey(hKey);
 
+    SystemParametersInfoW(0x2029, 0,
+                          reinterpret_cast<PVOID>(static_cast<ULONG_PTR>(baseSize)),
+                          SPIF_UPDATEINIFILE | SPIF_SENDCHANGE);
     SystemParametersInfoW(SPI_SETCURSORS, 0, nullptr, SPIF_UPDATEINIFILE | SPIF_SENDCHANGE);
     Wh_Log(L"Applied cursor pack: %s (size=%lu)", packName.c_str(), baseSize);
 }
