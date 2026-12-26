@@ -15,13 +15,42 @@
 /*
 # Minimal White Cursors
 
-![All 28 Minimal White Cursor Packs](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/preview_20_reais.png?v=2)
-
 Switch between **28 minimalist white cursor packs** (20 custom 4K vector packs + 8 curated community packs from [vsthemes.org](https://vsthemes.org/en/cursors)) directly from Windhawk Settings.
 
 Files are downloaded once per selected pack from the official [GitHub repository](https://github.com/caiquecato/minimal-white-cursors) and cached in `%LOCALAPPDATA%\MinimalWhiteCursors\`.
 
 If you enjoy these cursors, consider supporting development on [Buy Me a Coffee](https://buymeacoffee.com/caique1704u).
+
+## Gallery (All 28 Packs)
+
+![01 Classic Tapered](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/01_Classic_Tapered.png?v=3)
+![02 TailLess Dart](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/02_TailLess_Dart.png?v=3)
+![03 Soft Pebble](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/03_Soft_Pebble.png?v=3)
+![04 Hollow Outline](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/04_Hollow_Outline.png?v=3)
+![05 Origami Fold](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/05_Origami_Fold.png?v=3)
+![06 Architectural Needle](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/06_Architectural_Needle.png?v=3)
+![07 Crisp Pixel](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/07_Crisp_Pixel.png?v=3)
+![08 Swept Wing](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/08_Swept_Wing.png?v=3)
+![09 Fountain Nib](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/09_Fountain_Nib.png?v=3)
+![10 Detached Tail](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/10_Detached_Tail.png?v=3)
+![11 Chamfered Blade](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/11_Chamfered_Blade.png?v=3)
+![12 Minimal Crescent](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/12_Minimal_Crescent.png?v=3)
+![13 Double Chevron](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/13_Double_Chevron.png?v=3)
+![14 Stencil Cut](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/14_Stencil_Cut.png?v=3)
+![15 Diamond Kite](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/15_Diamond_Kite.png?v=3)
+![16 Ribbon Twist](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/16_Ribbon_Twist.png?v=3)
+![17 Swiss Dot Grid](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/17_Swiss_Dot_Grid.png?v=3)
+![18 Retro Mac Classic](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/18_Retro_Mac_Classic.png?v=3)
+![19 Floating Ring Base](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/19_Floating_Ring_Base.png?v=3)
+![20 Micro Compass](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/20_Micro_Compass.png?v=3)
+![21 Alkano White](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/21_Alkano_White.png?v=3)
+![22 Modest Light](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/22_Modest_Light.png?v=3)
+![23 Monolith Light](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/23_Monolith_Light.png?v=3)
+![24 Numix Light](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/24_Numix_Light.png?v=3)
+![25 Outlier LightsOut](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/25_Outlier_LightsOut.png?v=3)
+![26 Remus White](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/26_Remus_White.png?v=3)
+![27 Vision White](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/27_Vision_White.png?v=3)
+![28 Win11 Concept v2](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/previews/28_Win11_Concept_v2.png?v=3)
 */
 // ==/WindhawkModReadme==
 
