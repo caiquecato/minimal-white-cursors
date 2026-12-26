@@ -15,9 +15,9 @@
 /*
 # Minimal White Cursors
 
-![All 20 Minimal White Cursor Packs](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/preview_20_reais.png)
+![All 28 Minimal White Cursor Packs](https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/assets/preview_20_reais.png?v=2)
 
-Switch between **20 minimalist white cursor packs** built from 4K vector SVG sources directly from Windhawk Settings. Every pack includes all 17 Windows cursor roles (`32`, `48`, `64`, `96 px`) and smooth 24-frame `.ani` animations.
+Switch between **28 minimalist white cursor packs** (20 custom 4K vector packs + 8 curated community packs from [vsthemes.org](https://vsthemes.org/en/cursors)) directly from Windhawk Settings.
 
 Files are downloaded once per selected pack from the official [GitHub repository](https://github.com/caiquecato/minimal-white-cursors) and cached in `%LOCALAPPDATA%\MinimalWhiteCursors\`.
 
