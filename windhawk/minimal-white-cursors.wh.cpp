@@ -2,7 +2,7 @@
 // @id              minimal-white-cursors
 // @name            Minimal White Cursors
 // @description     Applies any of 20 minimalist white 4K cursor packs (17 roles, 32-96px, 24-frame .ani)
-// @version         1.0.0
+// @version         1.1.0
 // @author          caiquecato
 // @github          https://github.com/caiquecato
 // @homepage        https://github.com/caiquecato/minimal-white-cursors
@@ -51,6 +51,16 @@ If you enjoy these cursors, consider supporting development on [Buy Me a Coffee]
   - 18_Retro_Mac_Classic: 18 Retro Mac Classic
   - 19_Floating_Ring_Base: 19 Floating Ring Base
   - 20_Micro_Compass: 20 Micro Compass
+- size: 32
+  $name: Cursor Size (px)
+  $description: Global Windows cursor base size in pixels (default 32, range 32-128).
+  $options:
+  - 32: 32 px (Default)
+  - 48: 48 px
+  - 64: 64 px
+  - 80: 80 px
+  - 96: 96 px
+  - 128: 128 px
 */
 // ==/WindhawkModSettings==
 
@@ -129,7 +139,7 @@ static bool DownloadPack(const std::wstring& packName, const std::wstring& packD
     return true;
 }
 
-static void ApplyPack(const std::wstring& packName) {
+static void ApplyPack(const std::wstring& packName, int cursorSize) {
     std::wstring baseDir = GetCacheBaseDir();
     if (baseDir.empty()) {
         return;
@@ -148,6 +158,10 @@ static void ApplyPack(const std::wstring& packName) {
                    reinterpret_cast<const BYTE*>(packName.c_str()),
                    static_cast<DWORD>((packName.size() + 1) * sizeof(wchar_t)));
 
+    DWORD baseSize = static_cast<DWORD>(cursorSize < 32 ? 32 : (cursorSize > 128 ? 128 : cursorSize));
+    RegSetValueExW(hKey, L"CursorBaseSize", 0, REG_DWORD,
+                   reinterpret_cast<const BYTE*>(&baseSize), sizeof(baseSize));
+
     for (const auto& role : kRoles) {
         std::wstring localPath = packDir + L"\\" + role.fileName;
         RegSetValueExW(hKey, role.regName, 0, REG_SZ,
@@ -157,14 +171,15 @@ static void ApplyPack(const std::wstring& packName) {
     RegCloseKey(hKey);
 
     SystemParametersInfoW(SPI_SETCURSORS, 0, nullptr, SPIF_UPDATEINIFILE | SPIF_SENDCHANGE);
-    Wh_Log(L"Applied cursor pack: %s", packName.c_str());
+    Wh_Log(L"Applied cursor pack: %s (size=%lu)", packName.c_str(), baseSize);
 }
 
 static void ApplySelectedSettings() {
     PCWSTR packSetting = Wh_GetStringSetting(L"pack");
     std::wstring packName = (packSetting && *packSetting) ? packSetting : L"01_Classic_Tapered";
     Wh_FreeStringSetting(packSetting);
-    ApplyPack(packName);
+    int cursorSize = Wh_GetIntSetting(L"size");
+    ApplyPack(packName, cursorSize);
 }
 
 BOOL Wh_ModInit() {
