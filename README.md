@@ -13,6 +13,8 @@
 | ![09 Fountain Nib](assets/previews/09_Fountain_Nib.png) | ![10 Detached Tail](assets/previews/10_Detached_Tail.png) | ![11 Chamfered Blade](assets/previews/11_Chamfered_Blade.png) | ![12 Minimal Crescent](assets/previews/12_Minimal_Crescent.png) |
 | ![13 Double Chevron](assets/previews/13_Double_Chevron.png) | ![14 Stencil Cut](assets/previews/14_Stencil_Cut.png) | ![15 Diamond Kite](assets/previews/15_Diamond_Kite.png) | ![16 Ribbon Twist](assets/previews/16_Ribbon_Twist.png) |
 | ![17 Swiss Dot Grid](assets/previews/17_Swiss_Dot_Grid.png) | ![18 Retro Mac Classic](assets/previews/18_Retro_Mac_Classic.png) | ![19 Floating Ring Base](assets/previews/19_Floating_Ring_Base.png) | ![20 Micro Compass](assets/previews/20_Micro_Compass.png) |
+| ![21 Alkano White](assets/previews/21_Alkano_White.png) | ![22 Modest Light](assets/previews/22_Modest_Light.png) | ![23 Monolith Light](assets/previews/23_Monolith_Light.png) | ![24 Numix Light](assets/previews/24_Numix_Light.png) |
+| ![25 Outlier LightsOut](assets/previews/25_Outlier_LightsOut.png) | ![26 Remus White](assets/previews/26_Remus_White.png) | ![27 Vision White](assets/previews/27_Vision_White.png) | ![28 Win11 Concept v2](assets/previews/28_Win11_Concept_v2.png) |
 
 ## Install
 
