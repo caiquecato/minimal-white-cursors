@@ -32,7 +32,7 @@ HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,
 
 [Strings]
 CUR_DIR     = "Cursors\03_Soft_Pebble"
-SCHEME_NAME = "03 Soft Pebble White"
+SCHEME_NAME = "03 Soft Pebble"
 pointer     = "01_normal.cur"
 help        = "02_help.cur"
 work        = "03_working.ani"

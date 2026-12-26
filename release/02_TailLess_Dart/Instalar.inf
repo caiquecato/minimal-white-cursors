@@ -32,7 +32,7 @@ HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,
 
 [Strings]
 CUR_DIR     = "Cursors\02_TailLess_Dart"
-SCHEME_NAME = "02 Tail-less Dart White"
+SCHEME_NAME = "02 Tail-less Dart"
 pointer     = "01_normal.cur"
 help        = "02_help.cur"
 work        = "03_working.ani"

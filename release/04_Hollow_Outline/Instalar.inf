@@ -32,7 +32,7 @@ HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,
 
 [Strings]
 CUR_DIR     = "Cursors\04_Hollow_Outline"
-SCHEME_NAME = "04 Hollow Outline White"
+SCHEME_NAME = "04 Hollow Outline"
 pointer     = "01_normal.cur"
 help        = "02_help.cur"
 work        = "03_working.ani"

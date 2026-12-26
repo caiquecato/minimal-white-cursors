@@ -1,8 +1,8 @@
 // ==WindhawkMod==
 // @id              minimal-white-cursors
 // @name            Minimal White Cursors
-// @description     Applies any of 20 minimalist white 4K cursor packs (17 roles, 32-96px, 24-frame .ani)
-// @version         1.1.1
+// @description     Applies any of 28 minimalist white 4K cursor packs (20 custom + 8 curated)
+// @version         1.2.0
 // @author          caiquecato
 // @github          https://github.com/caiquecato
 // @homepage        https://github.com/caiquecato/minimal-white-cursors
@@ -51,6 +51,14 @@ If you enjoy these cursors, consider supporting development on [Buy Me a Coffee]
   - 18_Retro_Mac_Classic: 18 Retro Mac Classic
   - 19_Floating_Ring_Base: 19 Floating Ring Base
   - 20_Micro_Compass: 20 Micro Compass
+  - 21_Alkano_White: 21 Alkano White (Community)
+  - 22_Modest_Light: 22 Modest Light (Community)
+  - 23_Monolith_Light: 23 Monolith Light (Community)
+  - 24_Numix_Light: 24 Numix Light (Community)
+  - 25_Outlier_LightsOut: 25 Outlier LightsOut v2 (Community)
+  - 26_Remus_White: 26 Remus White (Community)
+  - 27_Vision_White: 27 Vision White (Community)
+  - 28_Win11_Concept_v2: 28 Windows 11 Concept v2 (Community)
 - size: 32
   $name: Cursor Size (px)
   $description: Global Windows cursor base size in pixels (default 32, range 32-128).

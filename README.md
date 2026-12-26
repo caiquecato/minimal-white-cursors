@@ -24,6 +24,19 @@
 
 `Normal` · `Help` · `Working` (24-frame `.ani`) · `Busy` (24-frame `.ani`) · `Precision` · `Text` · `Handwriting` · `Unavailable` · `Vertical Resize` · `Horizontal Resize` · `Diagonal Resize 1` · `Diagonal Resize 2` · `Move` · `Alternate` · `Link` · `Location Pin` · `Person`
 
+## Community Packs (`21`–`28`)
+
+The repository also includes 8 curated packs sourced from [vsthemes.org](https://vsthemes.org/en/cursors). All rights belong to their respective original authors:
+
+- `21_Alkano_White` — Alkano White
+- `22_Modest_Light` — Modest Light
+- `23_Monolith_Light` — Monolith Light
+- `24_Numix_Light` — Numix Light
+- `25_Outlier_LightsOut` — OutLier Lightsout v2
+- `26_Remus_White` — Remus White
+- `27_Vision_White` — Vision Cursor White
+- `28_Win11_Concept_v2` — Windows 11 Cursors Concept v2
+
 ## Support
 
 If these packs improved your desktop, you can support the project via **[Buy Me a Coffee](https://buymeacoffee.com/caique1704u)**.

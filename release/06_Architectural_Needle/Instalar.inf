@@ -32,7 +32,7 @@ HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,
 
 [Strings]
 CUR_DIR     = "Cursors\06_Architectural_Needle"
-SCHEME_NAME = "06 Architectural Needle White"
+SCHEME_NAME = "06 Architectural Needle"
 pointer     = "01_normal.cur"
 help        = "02_help.cur"
 work        = "03_working.ani"

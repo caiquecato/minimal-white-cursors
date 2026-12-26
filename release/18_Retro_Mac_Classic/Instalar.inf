@@ -32,7 +32,7 @@ HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,
 
 [Strings]
 CUR_DIR     = "Cursors\18_Retro_Mac_Classic"
-SCHEME_NAME = "18 Retro Mac Classic White"
+SCHEME_NAME = "18 Retro Mac Classic"
 pointer     = "01_normal.cur"
 help        = "02_help.cur"
 work        = "03_working.ani"

@@ -32,7 +32,7 @@ HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,
 
 [Strings]
 CUR_DIR     = "Cursors\08_Swept_Wing"
-SCHEME_NAME = "08 Swept Wing White"
+SCHEME_NAME = "08 Swept Wing"
 pointer     = "01_normal.cur"
 help        = "02_help.cur"
 work        = "03_working.ani"

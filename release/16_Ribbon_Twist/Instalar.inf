@@ -32,7 +32,7 @@ HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,
 
 [Strings]
 CUR_DIR     = "Cursors\16_Ribbon_Twist"
-SCHEME_NAME = "16 Ribbon Twist White"
+SCHEME_NAME = "16 Ribbon Twist"
 pointer     = "01_normal.cur"
 help        = "02_help.cur"
 work        = "03_working.ani"

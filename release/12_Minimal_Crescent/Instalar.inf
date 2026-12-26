@@ -32,7 +32,7 @@ HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,
 
 [Strings]
 CUR_DIR     = "Cursors\12_Minimal_Crescent"
-SCHEME_NAME = "12 Minimal Crescent White"
+SCHEME_NAME = "12 Minimal Crescent"
 pointer     = "01_normal.cur"
 help        = "02_help.cur"
 work        = "03_working.ani"
