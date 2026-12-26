@@ -1,0 +1,179 @@
+// ==WindhawkMod==
+// @id              minimal-white-cursors
+// @name            Minimal White Cursors
+// @description     Applies any of 20 minimalist white 4K cursor packs (17 roles, 32-96px, 24-frame .ani)
+// @version         1.0.0
+// @author          caiquecato
+// @github          https://github.com/caiquecato
+// @homepage        https://github.com/caiquecato/minimal-white-cursors
+// @donateUrl       https://buymeacoffee.com/caique1704u
+// @include         explorer.exe
+// @compilerOptions -lurlmon
+// ==/WindhawkMod==
+
+// ==WindhawkModReadme==
+/*
+# Minimal White Cursors
+
+Switch between **20 minimalist white cursor packs** built from 4K vector SVG sources directly from Windhawk Settings. Every pack includes all 17 Windows cursor roles (`32`, `48`, `64`, `96 px`) and smooth 24-frame `.ani` animations.
+
+Files are downloaded once per selected pack from the official [GitHub repository](https://github.com/caiquecato/minimal-white-cursors) and cached in `%LOCALAPPDATA%\MinimalWhiteCursors\`.
+
+If you enjoy these cursors, consider supporting development on [Buy Me a Coffee](https://buymeacoffee.com/caique1704u).
+*/
+// ==/WindhawkModReadme==
+
+// ==WindhawkModSettings==
+/*
+- pack: 01_Classic_Tapered
+  $name: Cursor Pack
+  $description: Choose one of the 20 minimalist white cursor packs to apply.
+  $options:
+  - 01_Classic_Tapered: 01 Classic Tapered
+  - 02_TailLess_Dart: 02 Tail-less Dart
+  - 03_Soft_Pebble: 03 Soft Pebble
+  - 04_Hollow_Outline: 04 Hollow Outline
+  - 05_Origami_Fold: 05 Origami Fold
+  - 06_Architectural_Needle: 06 Architectural Needle
+  - 07_Crisp_Pixel: 07 Crisp Pixel
+  - 08_Swept_Wing: 08 Swept Wing
+  - 09_Fountain_Nib: 09 Fountain Nib
+  - 10_Detached_Tail: 10 Detached Tail
+  - 11_Chamfered_Blade: 11 Chamfered Blade
+  - 12_Minimal_Crescent: 12 Minimal Crescent
+  - 13_Double_Chevron: 13 Double Chevron
+  - 14_Stencil_Cut: 14 Stencil Cut
+  - 15_Diamond_Kite: 15 Diamond Kite
+  - 16_Ribbon_Twist: 16 Ribbon Twist
+  - 17_Swiss_Dot_Grid: 17 Swiss Dot Grid
+  - 18_Retro_Mac_Classic: 18 Retro Mac Classic
+  - 19_Floating_Ring_Base: 19 Floating Ring Base
+  - 20_Micro_Compass: 20 Micro Compass
+*/
+// ==/WindhawkModSettings==
+
+#include <windows.h>
+#include <urlmon.h>
+#include <shlobj.h>
+#include <string>
+#include <vector>
+
+struct CursorRole {
+    const wchar_t* regName;
+    const wchar_t* fileName;
+};
+
+static const CursorRole kRoles[] = {
+    {L"Arrow",       L"01_normal.cur"},
+    {L"Help",        L"02_help.cur"},
+    {L"AppStarting", L"03_working.ani"},
+    {L"Wait",        L"04_busy.ani"},
+    {L"Crosshair",   L"05_precision.cur"},
+    {L"IBeam",       L"06_text.cur"},
+    {L"NWPen",       L"07_handwriting.cur"},
+    {L"No",          L"08_unavailable.cur"},
+    {L"SizeNS",      L"09_size_ns.cur"},
+    {L"SizeWE",      L"10_size_we.cur"},
+    {L"SizeNWSE",    L"11_size_nwse.cur"},
+    {L"SizeNESW",    L"12_size_nesw.cur"},
+    {L"SizeAll",     L"13_move.cur"},
+    {L"UpArrow",     L"14_alternate.cur"},
+    {L"Hand",        L"15_link.cur"},
+    {L"Pin",         L"16_pin.cur"},
+    {L"Person",      L"17_person.cur"},
+};
+
+static std::wstring GetCacheBaseDir() {
+    wchar_t buf[MAX_PATH] = {};
+    if (FAILED(SHGetFolderPathW(nullptr, CSIDL_LOCAL_APPDATA, nullptr, 0, buf))) {
+        return L"";
+    }
+    return std::wstring(buf) + L"\\MinimalWhiteCursors";
+}
+
+static bool EnsureDir(const std::wstring& path) {
+    int res = SHCreateDirectoryExW(nullptr, path.c_str(), nullptr);
+    return res == ERROR_SUCCESS || res == ERROR_ALREADY_EXISTS;
+}
+
+static bool FileExistsNonEmpty(const std::wstring& path) {
+    WIN32_FILE_ATTRIBUTE_DATA fad = {};
+    if (!GetFileAttributesExW(path.c_str(), GetFileExInfoStandard, &fad)) {
+        return false;
+    }
+    return (fad.nFileSizeHigh > 0) || (fad.nFileSizeLow > 0);
+}
+
+static bool DownloadPack(const std::wstring& packName, const std::wstring& packDir) {
+    if (!EnsureDir(packDir)) {
+        return false;
+    }
+    const std::wstring baseUrl =
+        L"https://raw.githubusercontent.com/caiquecato/minimal-white-cursors/main/release/" +
+        packName + L"/";
+
+    for (const auto& role : kRoles) {
+        std::wstring localPath = packDir + L"\\" + role.fileName;
+        if (FileExistsNonEmpty(localPath)) {
+            continue;
+        }
+        std::wstring url = baseUrl + role.fileName;
+        HRESULT hr = URLDownloadToFileW(nullptr, url.c_str(), localPath.c_str(), 0, nullptr);
+        if (FAILED(hr)) {
+            Wh_Log(L"Failed to download %s (hr=0x%08X)", url.c_str(), hr);
+            return false;
+        }
+    }
+    return true;
+}
+
+static void ApplyPack(const std::wstring& packName) {
+    std::wstring baseDir = GetCacheBaseDir();
+    if (baseDir.empty()) {
+        return;
+    }
+    std::wstring packDir = baseDir + L"\\" + packName;
+    if (!DownloadPack(packName, packDir)) {
+        return;
+    }
+
+    HKEY hKey = nullptr;
+    if (RegOpenKeyExW(HKEY_CURRENT_USER, L"Control Panel\\Cursors", 0, KEY_SET_VALUE, &hKey) != ERROR_SUCCESS) {
+        return;
+    }
+
+    RegSetValueExW(hKey, nullptr, 0, REG_SZ,
+                   reinterpret_cast<const BYTE*>(packName.c_str()),
+                   static_cast<DWORD>((packName.size() + 1) * sizeof(wchar_t)));
+
+    for (const auto& role : kRoles) {
+        std::wstring localPath = packDir + L"\\" + role.fileName;
+        RegSetValueExW(hKey, role.regName, 0, REG_SZ,
+                       reinterpret_cast<const BYTE*>(localPath.c_str()),
+                       static_cast<DWORD>((localPath.size() + 1) * sizeof(wchar_t)));
+    }
+    RegCloseKey(hKey);
+
+    SystemParametersInfoW(SPI_SETCURSORS, 0, nullptr, SPIF_UPDATEINIFILE | SPIF_SENDCHANGE);
+    Wh_Log(L"Applied cursor pack: %s", packName.c_str());
+}
+
+static void ApplySelectedSettings() {
+    PCWSTR packSetting = Wh_GetStringSetting(L"pack");
+    std::wstring packName = (packSetting && *packSetting) ? packSetting : L"01_Classic_Tapered";
+    Wh_FreeStringSetting(packSetting);
+    ApplyPack(packName);
+}
+
+BOOL Wh_ModInit() {
+    ApplySelectedSettings();
+    return TRUE;
+}
+
+void Wh_ModSettingsChanged() {
+    ApplySelectedSettings();
+}
+
+void Wh_ModUninit() {
+    // Keep last applied cursor scheme or restore manually in Mouse Properties.
+}
